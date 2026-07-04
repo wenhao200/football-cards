@@ -1,7 +1,7 @@
 import { renderPack } from './src/pack-renderer.js';
 import { generatePackRarity, drawCard } from './src/pack-generator.js';
 import { initChargeSystem } from './src/charge-system.js';
-import { createExplosion, flashScreen } from './src/effects.js';
+import { createExplosion, createFireworks, createFallingFlowers, flashScreen } from './src/effects.js';
 import { renderCard } from './src/card-renderer.js';
 import { revealCard } from './src/card-animation.js';
 import { loadState, addToCollection, incrementPacksOpened, getCollectionProgress } from './src/state.js';
@@ -40,7 +40,6 @@ async function openPack(stage, packElement, rarity, players, statsBar) {
   if (isOpening) return;
   isOpening = true;
 
-  // Ensure no stale pack remains and charge bar is reset before opening.
   packElement.remove();
   const chargeFill = document.getElementById('charge-fill');
   if (chargeFill) {
@@ -51,7 +50,6 @@ async function openPack(stage, packElement, rarity, players, statsBar) {
   flashScreen(stage, explosionColors[rarity]);
   await createExplosion(stage, explosionColors[rarity], intensity[rarity]);
 
-  // Defensive: clear any leftover pack before showing the card.
   stage.querySelectorAll('.pack').forEach(el => el.remove());
 
   const player = drawCard(rarity, players);
@@ -60,18 +58,29 @@ async function openPack(stage, packElement, rarity, players, statsBar) {
 
   await revealCard(card, rarity);
 
+  // Rarity-specific celebration effects
+  if (rarity === 'epic' || rarity === 'legendary') {
+    const colors = rarity === 'legendary'
+      ? ['#ffd700', '#ff69b4', '#00ffff', '#ff4500', '#ffffff']
+      : ['#9932cc', '#00ffff', '#ffffff', '#ff00ff'];
+    await createFireworks(stage, colors, rarity === 'legendary' ? 8 : 5);
+  }
+
+  if (rarity === 'legendary') {
+    await createFallingFlowers(stage, 3000);
+  }
+
   const state = loadState();
   addToCollection(state, player.id);
   incrementPacksOpened(state);
   updateStats(statsBar, state, players);
 
   setTimeout(() => {
-    // Fully clear stage before spawning the next pack.
     stage.querySelectorAll('.pack').forEach(el => el.remove());
     stage.querySelectorAll('.card').forEach(el => el.remove());
     isOpening = false;
     startNewPack(stage, players, statsBar);
-  }, 1500);
+  }, rarity === 'legendary' ? 2500 : 1500);
 }
 
 function startNewPack(stage, players, statsBar) {
