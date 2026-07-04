@@ -561,9 +561,10 @@ html, body {
 
 .shop-item {
   display: flex;
-  align-items: center;
-  gap: 2vw;
-  padding: 1.5vh 2vw;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1vh;
+  padding: 2vh 2vw;
   background: rgba(42, 42, 74, 0.6);
   border: 2px solid rgba(255,255,255,0.1);
   border-radius: 8px;
@@ -576,28 +577,30 @@ html, body {
 }
 
 .shop-item-icon {
-  font-size: clamp(24px, 5vh, 40px);
+  font-size: clamp(28px, 5vh, 44px);
 }
 
 .shop-item-info {
-  flex: 1;
+  width: 100%;
 }
 
 .shop-item-name {
-  font-size: clamp(10px, 2vh, 14px);
-  margin-bottom: 0.5vh;
+  font-size: clamp(12px, 2.2vh, 16px);
+  margin-bottom: 0.8vh;
 }
 
 .shop-item-desc {
-  font-size: clamp(8px, 1.5vh, 11px);
-  opacity: 0.8;
-  line-height: 1.4;
+  font-size: clamp(10px, 1.7vh, 13px);
+  opacity: 0.9;
+  line-height: 1.6;
+  white-space: normal;
+  word-break: break-word;
 }
 
 .shop-buy-btn {
   font-family: inherit;
-  font-size: clamp(10px, 1.8vh, 13px);
-  padding: 1vh 2vw;
+  font-size: clamp(11px, 2vh, 14px);
+  padding: 1.2vh 3vw;
   background: var(--accent-color);
   border: none;
   color: #1a1a2e;
@@ -605,6 +608,7 @@ html, body {
   border-radius: 4px;
   font-weight: bold;
   transition: transform 0.1s;
+  align-self: flex-end;
 }
 
 .shop-buy-btn:hover {
