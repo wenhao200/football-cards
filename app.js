@@ -6,7 +6,6 @@ import { renderCard } from './src/card-renderer.js';
 import { revealCard } from './src/card-animation.js';
 import { loadState, addToCollection, incrementPacksOpened, getCollectionProgress } from './src/state.js';
 import { showCollection } from './src/collection-ui.js';
-import players from './players.json' assert { type: 'json' };
 
 const explosionColors = {
   common: '#8b7355',
@@ -17,7 +16,15 @@ const explosionColors = {
 
 const intensity = { common: 1, rare: 1.5, epic: 2, legendary: 3 };
 
-function updateStats(appElement, state) {
+async function loadPlayers() {
+  const response = await fetch('./players.json');
+  if (!response.ok) {
+    throw new Error(`Failed to load players.json: ${response.status} ${response.statusText}`);
+  }
+  return response.json();
+}
+
+function updateStats(appElement, state, players) {
   let stats = appElement.querySelector('.stats-bar');
   if (!stats) {
     stats = document.createElement('div');
@@ -28,7 +35,7 @@ function updateStats(appElement, state) {
   stats.innerHTML = `已抽 ${state.packsOpened} 包   收藏 ${progress.collected} / ${progress.total}`;
 }
 
-async function openPack(appElement, packElement, rarity) {
+async function openPack(appElement, packElement, rarity, players) {
   packElement.remove();
 
   flashScreen(appElement, explosionColors[rarity]);
@@ -45,26 +52,28 @@ async function openPack(appElement, packElement, rarity) {
   const state = loadState();
   addToCollection(state, player.id);
   incrementPacksOpened(state);
-  updateStats(appElement, state);
+  updateStats(appElement, state, players);
 }
 
-function startNewPack(appElement) {
+function startNewPack(appElement, players) {
   appElement.querySelectorAll('.card').forEach(c => c.remove());
   const rarity = generatePackRarity();
   const pack = renderPack(rarity);
   appElement.appendChild(pack);
 
   initChargeSystem(pack, appElement, () => {
-    openPack(appElement, pack, rarity).then(() => {
-      setTimeout(() => startNewPack(appElement), 1500);
+    openPack(appElement, pack, rarity, players).then(() => {
+      setTimeout(() => startNewPack(appElement, players), 1500);
     });
   });
 }
 
-function init() {
+async function init() {
   const app = document.getElementById('app');
-  updateStats(app, loadState());
-  startNewPack(app);
+  const players = await loadPlayers();
+
+  updateStats(app, loadState(), players);
+  startNewPack(app, players);
 
   window.addEventListener('keydown', (e) => {
     if (e.code === 'KeyC') {
@@ -80,4 +89,7 @@ function init() {
   });
 }
 
-init();
+init().catch(err => {
+  console.error('Failed to initialize app:', err);
+  document.getElementById('app').innerHTML += `<div style="color:#ff4444; text-align:center; margin-top:20px;">加载失败：${err.message}</div>`;
+});
