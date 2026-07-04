@@ -274,6 +274,8 @@ body {
   width: 100%;
   text-align: center;
   font-size: 8px;
+  z-index: 100;
+  pointer-events: none;
 }
 
 /* Task 10: CRT effects */

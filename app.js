@@ -16,6 +16,8 @@ const explosionColors = {
 
 const intensity = { common: 1, rare: 1.5, epic: 2, legendary: 3 };
 
+let isOpening = false;
+
 async function loadPlayers() {
   const response = await fetch('./players.json');
   if (!response.ok) {
@@ -35,7 +37,15 @@ function updateStats(appElement, state, players) {
   stats.innerHTML = `已抽 ${state.packsOpened} 包   收藏 ${progress.collected} / ${progress.total}`;
 }
 
+function clearBoard(appElement) {
+  appElement.querySelectorAll('.pack').forEach(el => el.remove());
+  appElement.querySelectorAll('.card').forEach(el => el.remove());
+}
+
 async function openPack(appElement, packElement, rarity, players) {
+  if (isOpening) return;
+  isOpening = true;
+
   packElement.remove();
 
   flashScreen(appElement, explosionColors[rarity]);
@@ -53,18 +63,24 @@ async function openPack(appElement, packElement, rarity, players) {
   addToCollection(state, player.id);
   incrementPacksOpened(state);
   updateStats(appElement, state, players);
+
+  setTimeout(() => {
+    isOpening = false;
+    startNewPack(appElement, players);
+  }, 1500);
 }
 
 function startNewPack(appElement, players) {
-  appElement.querySelectorAll('.card').forEach(c => c.remove());
+  if (isOpening) return;
+
+  clearBoard(appElement);
+
   const rarity = generatePackRarity();
   const pack = renderPack(rarity);
   appElement.appendChild(pack);
 
   initChargeSystem(pack, appElement, () => {
-    openPack(appElement, pack, rarity, players).then(() => {
-      setTimeout(() => startNewPack(appElement, players), 1500);
-    });
+    openPack(appElement, pack, rarity, players);
   });
 }
 
