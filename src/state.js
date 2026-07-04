@@ -31,3 +31,9 @@ export function incrementPacksOpened(state) {
   state.packsOpened += 1;
   saveState(state);
 }
+
+export function getCollectionProgress(state, players) {
+  const total = Object.values(players).reduce((sum, pool) => sum + pool.length, 0);
+  const collected = state.collection.size;
+  return { collected, total, undiscovered: total - collected };
+}
