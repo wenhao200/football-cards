@@ -40,10 +40,19 @@ async function openPack(stage, packElement, rarity, players, statsBar) {
   if (isOpening) return;
   isOpening = true;
 
+  // Ensure no stale pack remains and charge bar is reset before opening.
   packElement.remove();
+  const chargeFill = document.getElementById('charge-fill');
+  if (chargeFill) {
+    chargeFill.style.width = '0%';
+    chargeFill.style.background = '#fff';
+  }
 
   flashScreen(stage, explosionColors[rarity]);
   await createExplosion(stage, explosionColors[rarity], intensity[rarity]);
+
+  // Defensive: clear any leftover pack before showing the card.
+  stage.querySelectorAll('.pack').forEach(el => el.remove());
 
   const player = drawCard(rarity, players);
   const card = renderCard({ ...player, rarity });
@@ -57,6 +66,9 @@ async function openPack(stage, packElement, rarity, players, statsBar) {
   updateStats(statsBar, state, players);
 
   setTimeout(() => {
+    // Fully clear stage before spawning the next pack.
+    stage.querySelectorAll('.pack').forEach(el => el.remove());
+    stage.querySelectorAll('.card').forEach(el => el.remove());
     isOpening = false;
     startNewPack(stage, players, statsBar);
   }, 1500);
@@ -97,6 +109,14 @@ async function init() {
       }
     }
   });
+
+  const collectionBtn = document.getElementById('collection-btn');
+  if (collectionBtn) {
+    collectionBtn.addEventListener('click', () => {
+      const state = loadState();
+      showCollection(stage, state, players);
+    });
+  }
 }
 
 init().catch(err => {

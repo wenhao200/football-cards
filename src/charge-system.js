@@ -13,6 +13,7 @@ export function initChargeSystem(packElement, appElement, chargeFill, onChargeCo
   let charging = false;
   let chargeStartTime = 0;
   let animationFrame = null;
+  let completed = false;
 
   function resetChargeBar() {
     if (chargeFill) {
@@ -33,7 +34,10 @@ export function initChargeSystem(packElement, appElement, chargeFill, onChargeCo
       packElement.classList.remove('pack-shake');
       appElement.classList.remove('screen-shake');
       resetChargeBar();
-      onChargeComplete();
+      if (!completed) {
+        completed = true;
+        onChargeComplete();
+      }
       return;
     }
 
