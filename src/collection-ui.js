@@ -1,5 +1,6 @@
 import { renderCard } from './card-renderer.js';
-import { getCardDrawCount } from './state.js';
+import { getCardDrawCount, saveState } from './state.js';
+import { sellDuplicateCards, CARD_PRICES } from './shop.js';
 
 const RARITY_ORDER = ['common', 'rare', 'epic', 'legendary'];
 const RARITY_LABELS = {
@@ -40,6 +41,7 @@ export function showCollection(container, state, players) {
           </div>
         `).join('')}
       </div>
+      <button id="sell-duplicates" class="collection-btn sell-btn">💰 一键出售重复卡</button>
     </div>
     <div class="collection-filters">
       <button data-filter="all" class="active">全部</button>
@@ -55,23 +57,40 @@ export function showCollection(container, state, players) {
   container.appendChild(overlay);
 
   const grid = overlay.querySelector('#collection-grid');
-  renderGrid(grid, allPlayers, state.collection, 'all');
+  renderGrid(grid, allPlayers, state, 'all');
 
   overlay.querySelectorAll('.collection-filters button').forEach(btn => {
     btn.addEventListener('click', () => {
       overlay.querySelectorAll('.collection-filters button').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
-      renderGrid(grid, allPlayers, state.collection, btn.dataset.filter);
+      renderGrid(grid, allPlayers, state, btn.dataset.filter);
     });
   });
 
   overlay.querySelector('#close-collection').addEventListener('click', () => {
     overlay.remove();
   });
+
+  overlay.querySelector('#sell-duplicates').addEventListener('click', () => {
+    const result = sellDuplicateCards(state, players);
+    if (result.totalCoins > 0) {
+      saveState(state);
+      const priceInfo = Object.entries(CARD_PRICES).map(([r, p]) => `${RARITY_LABELS[r]}:${p}🪙`).join(' ');
+      alert(`出售了 ${result.sold.length} 种重复卡，获得 ${result.totalCoins} 🪙\n\n当前售价：${priceInfo}\n出售倍数：${state.sellMultiplier || 1}x`);
+      // Refresh display
+      showCollection(container, state, players);
+      // Update main coin display
+      const coinDisplay = document.getElementById('coin-display');
+      if (coinDisplay) coinDisplay.textContent = `🪙 ${state.coins || 0}`;
+    } else {
+      alert('没有可出售的重复卡');
+    }
+  });
 }
 
-function renderGrid(grid, allPlayers, collection, filter) {
+function renderGrid(grid, allPlayers, state, filter) {
   grid.innerHTML = '';
+  const collection = state.collection;
   const filtered = filter === 'all' ? allPlayers : allPlayers.filter(p => p.rarity === filter);
 
   for (const player of filtered) {

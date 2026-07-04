@@ -14,6 +14,7 @@ export function initChargeSystem(packElement, appElement, chargeFill, onChargeCo
   let chargeStartTime = 0;
   let animationFrame = null;
   let completed = false;
+  let enabled = true;
 
   function resetChargeBar() {
     if (chargeFill) {
@@ -45,7 +46,7 @@ export function initChargeSystem(packElement, appElement, chargeFill, onChargeCo
   }
 
   function startCharge() {
-    if (charging) return;
+    if (!enabled || charging) return;
     charging = true;
     chargeStartTime = performance.now();
     packElement.classList.add('pack-shake');
@@ -76,7 +77,12 @@ export function initChargeSystem(packElement, appElement, chargeFill, onChargeCo
     }
   }, { signal });
 
-  return { startCharge, releaseCharge, resetChargeBar };
+  return {
+    startCharge,
+    releaseCharge,
+    resetChargeBar,
+    setEnabled(value) { enabled = value; }
+  };
 }
 
 function getChargeColor(progress) {

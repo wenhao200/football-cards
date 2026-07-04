@@ -17,12 +17,24 @@
     </header>
     <main class="game-stage" id="game-stage"></main>
     <footer class="game-footer">
+      <div class="active-items" id="active-items"></div>
       <div class="charge-bar" id="charge-bar">
         <div class="charge-fill" id="charge-fill"></div>
       </div>
       <div class="stats-bar" id="stats-bar"></div>
     </footer>
   </div>
+
+  <aside class="shop-panel" id="shop-panel">
+    <div class="shop-header">
+      <span class="shop-title">🏪 道具商店</span>
+      <span class="coin-display" id="coin-display">🪙 0</span>
+    </div>
+    <div class="shop-items" id="shop-items"></div>
+  </aside>
+
+  <button class="shop-toggle" id="shop-toggle">🏪</button>
+
   <script type="module" src="app.js"></script>
 </body>
 </html>
