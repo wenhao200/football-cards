@@ -66,8 +66,10 @@ async function revealSingleCard(stage, rarity, players, index = 0, total = 1) {
 
   await revealCard(card, rarity);
 
-  // Add presentation pulse after reveal
-  card.classList.add('card-presenting');
+  // Add presentation pulse for epic/legendary cards only
+  if (rarity === 'epic' || rarity === 'legendary') {
+    card.classList.add('card-presenting');
+  }
 
   const state = loadState();
   addCardDraw(state, player.id);
