@@ -1,4 +1,5 @@
 import { renderCard } from './card-renderer.js';
+import { getCardDrawCount } from './state.js';
 
 const RARITY_ORDER = ['common', 'rare', 'epic', 'legendary'];
 const RARITY_LABELS = {
@@ -86,6 +87,12 @@ function renderGrid(grid, allPlayers, collection, filter) {
       card.style.height = 'auto';
       card.style.aspectRatio = '100/140';
       cell.appendChild(card);
+
+      const drawCount = getCardDrawCount(state, player.id);
+      const countLabel = document.createElement('div');
+      countLabel.className = 'cell-count';
+      countLabel.textContent = `已抽 ${drawCount} 次`;
+      cell.appendChild(countLabel);
 
       const nameLabel = document.createElement('div');
       nameLabel.className = 'cell-name';

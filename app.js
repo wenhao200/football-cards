@@ -4,7 +4,7 @@ import { initChargeSystem } from './src/charge-system.js';
 import { createExplosion, createFireworks, createFallingFlowers, flashScreen } from './src/effects.js';
 import { renderCard } from './src/card-renderer.js';
 import { revealCard } from './src/card-animation.js';
-import { loadState, addToCollection, incrementPacksOpened, getCollectionProgress } from './src/state.js';
+import { loadState, addCardDraw, incrementPacksOpened, getCollectionProgress } from './src/state.js';
 import { showCollection } from './src/collection-ui.js';
 
 const explosionColors = {
@@ -71,7 +71,7 @@ async function openPack(stage, packElement, rarity, players, statsBar) {
   }
 
   const state = loadState();
-  addToCollection(state, player.id);
+  addCardDraw(state, player.id);
   incrementPacksOpened(state);
   updateStats(statsBar, state, players);
 

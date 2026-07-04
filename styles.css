@@ -427,6 +427,13 @@ html, body {
   opacity: 0.6;
 }
 
+.cell-count {
+  margin-top: 0.5vh;
+  font-size: clamp(7px, 1.4vh, 11px);
+  color: var(--accent-color);
+  text-align: center;
+}
+
 .collection-footer {
   margin-top: auto;
   padding-top: 2vh;
