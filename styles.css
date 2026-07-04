@@ -515,8 +515,34 @@ html, body {
   background: rgba(0,0,0,0.2);
 }
 
+.shop-header-right {
+  display: flex;
+  align-items: center;
+  gap: 2vw;
+}
+
 .shop-title {
   font-size: clamp(12px, 2.5vh, 18px);
+}
+
+.shop-close {
+  font-family: inherit;
+  font-size: clamp(14px, 2.5vh, 20px);
+  width: clamp(28px, 5vh, 36px);
+  height: clamp(28px, 5vh, 36px);
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.3);
+  color: var(--text-color);
+  cursor: pointer;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s;
+}
+
+.shop-close:hover {
+  background: rgba(231, 76, 60, 0.6);
 }
 
 .coin-display {

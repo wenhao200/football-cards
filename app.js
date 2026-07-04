@@ -263,9 +263,15 @@ async function init() {
 
   const shopToggle = document.getElementById('shop-toggle');
   const shopPanel = document.getElementById('shop-panel');
+  const shopClose = document.getElementById('shop-close');
   if (shopToggle && shopPanel) {
     shopToggle.addEventListener('click', () => {
       shopPanel.classList.toggle('open');
+    });
+  }
+  if (shopClose && shopPanel) {
+    shopClose.addEventListener('click', () => {
+      shopPanel.classList.remove('open');
     });
   }
 }
