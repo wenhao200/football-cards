@@ -35,30 +35,35 @@ body {
 
 /* Task 4: Pack styles */
 .pack {
-  width: 120px;
-  height: 160px;
-  background: #2a2a4a;
+  width: 128px;
+  height: 176px;
+  background: linear-gradient(180deg, #2a2a4a 0%, #1a1a2e 100%);
   border: 4px solid;
+  border-radius: 4px;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: flex-start;
   align-items: center;
-  padding: 12px;
+  padding: 10px;
   margin: 0 auto;
   position: relative;
   transition: transform 0.1s;
+  box-shadow: inset 0 0 12px rgba(0,0,0,0.5);
+}
+
+.pack-sprite {
+  width: 80px;
+  height: 104px;
+  margin: 4px 0;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
 }
 
 .pack-label {
-  font-size: 10px;
+  font-size: 9px;
   text-align: center;
-}
-
-.pack-seal {
-  width: 40px;
-  height: 40px;
-  background: currentColor;
-  clip-path: polygon(50% 0%, 100% 38%, 82% 100%, 18% 100%, 0% 38%);
+  margin-top: 4px;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.8);
 }
 
 .pack-shake {
@@ -128,10 +133,22 @@ body {
 }
 
 .card-avatar {
-  width: 50px;
-  height: 50px;
-  background: #4a4a6a;
+  width: 56px;
+  height: 56px;
+  background: #1a1a2e;
+  border: 2px solid rgba(255,255,255,0.1);
   margin: 4px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.card-avatar-canvas {
+  width: 100%;
+  height: 100%;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
 }
 
 .card-name {

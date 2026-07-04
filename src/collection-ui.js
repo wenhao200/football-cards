@@ -55,17 +55,16 @@ function renderGrid(grid, allPlayers, collection, filter) {
     cell.className = `collection-cell ${isOwned ? 'owned' : 'missing'}`;
 
     if (isOwned) {
-      const card = renderCard(player);
+      const card = renderCard(player, true);
       card.style.position = 'static';
       card.style.transform = 'none';
       cell.appendChild(card);
     } else {
-      cell.innerHTML = `
-        <div class="card card-${player.rarity}" style="border-color: ${getRarityColor(player.rarity)}">
-          <div class="card-avatar" style="background:#333"></div>
-          <div class="card-name">???</div>
-        </div>
-      `;
+      const placeholderPlayer = { ...player, name: '???', nation: '?', club: '?' };
+      const card = renderCard(placeholderPlayer, false);
+      card.style.position = 'static';
+      card.style.transform = 'none';
+      cell.appendChild(card);
     }
 
     grid.appendChild(cell);
