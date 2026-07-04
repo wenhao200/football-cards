@@ -1,0 +1,2250 @@
+{
+  "common": [
+    {
+      "id": "c001",
+      "name": "Pixel Striker 01",
+      "rating": 66,
+      "position": "FW",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 67,
+        "shooting": 72,
+        "passing": 65,
+        "dribbling": 69,
+        "defense": 51,
+        "physical": 68
+      }
+    },
+    {
+      "id": "c002",
+      "name": "Pixel Midfielder 02",
+      "rating": 60,
+      "position": "MF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 59,
+        "shooting": 55,
+        "passing": 66,
+        "dribbling": 60,
+        "defense": 59,
+        "physical": 62
+      }
+    },
+    {
+      "id": "c003",
+      "name": "Pixel Defender 03",
+      "rating": 63,
+      "position": "DF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 61,
+        "shooting": 56,
+        "passing": 63,
+        "dribbling": 62,
+        "defense": 69,
+        "physical": 64
+      }
+    },
+    {
+      "id": "c004",
+      "name": "Pixel Keeper 04",
+      "rating": 61,
+      "position": "GK",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 46,
+        "shooting": 36,
+        "passing": 57,
+        "dribbling": 45,
+        "defense": 61,
+        "physical": 68
+      }
+    },
+    {
+      "id": "c005",
+      "name": "Pixel Striker 05",
+      "rating": 62,
+      "position": "FW",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 69,
+        "shooting": 69,
+        "passing": 53,
+        "dribbling": 64,
+        "defense": 49,
+        "physical": 60
+      }
+    },
+    {
+      "id": "c006",
+      "name": "Pixel Midfielder 06",
+      "rating": 68,
+      "position": "MF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 74,
+        "shooting": 72,
+        "passing": 77,
+        "dribbling": 71,
+        "defense": 63,
+        "physical": 67
+      }
+    },
+    {
+      "id": "c007",
+      "name": "Pixel Defender 07",
+      "rating": 62,
+      "position": "DF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 61,
+        "shooting": 51,
+        "passing": 58,
+        "dribbling": 53,
+        "defense": 68,
+        "physical": 62
+      }
+    },
+    {
+      "id": "c008",
+      "name": "Pixel Keeper 08",
+      "rating": 66,
+      "position": "GK",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 55,
+        "shooting": 48,
+        "passing": 56,
+        "dribbling": 50,
+        "defense": 72,
+        "physical": 71
+      }
+    },
+    {
+      "id": "c009",
+      "name": "Pixel Striker 09",
+      "rating": 67,
+      "position": "FW",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 70,
+        "shooting": 75,
+        "passing": 65,
+        "dribbling": 72,
+        "defense": 52,
+        "physical": 67
+      }
+    },
+    {
+      "id": "c010",
+      "name": "Pixel Midfielder 10",
+      "rating": 64,
+      "position": "MF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 62,
+        "shooting": 60,
+        "passing": 67,
+        "dribbling": 67,
+        "defense": 62,
+        "physical": 62
+      }
+    },
+    {
+      "id": "c011",
+      "name": "Pixel Defender 11",
+      "rating": 67,
+      "position": "DF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 70,
+        "shooting": 54,
+        "passing": 64,
+        "dribbling": 60,
+        "defense": 74,
+        "physical": 72
+      }
+    },
+    {
+      "id": "c012",
+      "name": "Pixel Keeper 12",
+      "rating": 63,
+      "position": "GK",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 53,
+        "shooting": 38,
+        "passing": 59,
+        "dribbling": 51,
+        "defense": 68,
+        "physical": 66
+      }
+    },
+    {
+      "id": "c013",
+      "name": "Pixel Striker 13",
+      "rating": 64,
+      "position": "FW",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 64,
+        "shooting": 70,
+        "passing": 56,
+        "dribbling": 64,
+        "defense": 49,
+        "physical": 59
+      }
+    },
+    {
+      "id": "c014",
+      "name": "Pixel Midfielder 14",
+      "rating": 60,
+      "position": "MF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 61,
+        "shooting": 58,
+        "passing": 67,
+        "dribbling": 66,
+        "defense": 62,
+        "physical": 58
+      }
+    },
+    {
+      "id": "c015",
+      "name": "Pixel Defender 15",
+      "rating": 67,
+      "position": "DF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 65,
+        "shooting": 53,
+        "passing": 67,
+        "dribbling": 58,
+        "defense": 68,
+        "physical": 73
+      }
+    },
+    {
+      "id": "c016",
+      "name": "Pixel Keeper 16",
+      "rating": 64,
+      "position": "GK",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 51,
+        "shooting": 42,
+        "passing": 56,
+        "dribbling": 50,
+        "defense": 65,
+        "physical": 68
+      }
+    },
+    {
+      "id": "c017",
+      "name": "Pixel Striker 17",
+      "rating": 60,
+      "position": "FW",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 62,
+        "shooting": 69,
+        "passing": 59,
+        "dribbling": 66,
+        "defense": 43,
+        "physical": 64
+      }
+    },
+    {
+      "id": "c018",
+      "name": "Pixel Midfielder 18",
+      "rating": 65,
+      "position": "MF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 66,
+        "shooting": 60,
+        "passing": 74,
+        "dribbling": 72,
+        "defense": 64,
+        "physical": 63
+      }
+    },
+    {
+      "id": "c019",
+      "name": "Pixel Defender 19",
+      "rating": 64,
+      "position": "DF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 61,
+        "shooting": 55,
+        "passing": 68,
+        "dribbling": 55,
+        "defense": 64,
+        "physical": 67
+      }
+    },
+    {
+      "id": "c020",
+      "name": "Pixel Keeper 20",
+      "rating": 68,
+      "position": "GK",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 57,
+        "shooting": 51,
+        "passing": 61,
+        "dribbling": 52,
+        "defense": 68,
+        "physical": 75
+      }
+    },
+    {
+      "id": "c021",
+      "name": "Pixel Striker 21",
+      "rating": 63,
+      "position": "FW",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 64,
+        "shooting": 69,
+        "passing": 54,
+        "dribbling": 66,
+        "defense": 45,
+        "physical": 61
+      }
+    },
+    {
+      "id": "c022",
+      "name": "Pixel Midfielder 22",
+      "rating": 69,
+      "position": "MF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 69,
+        "shooting": 73,
+        "passing": 71,
+        "dribbling": 69,
+        "defense": 66,
+        "physical": 66
+      }
+    },
+    {
+      "id": "c023",
+      "name": "Pixel Defender 23",
+      "rating": 63,
+      "position": "DF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 64,
+        "shooting": 50,
+        "passing": 60,
+        "dribbling": 60,
+        "defense": 72,
+        "physical": 68
+      }
+    },
+    {
+      "id": "c024",
+      "name": "Pixel Keeper 24",
+      "rating": 62,
+      "position": "GK",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 48,
+        "shooting": 44,
+        "passing": 55,
+        "dribbling": 51,
+        "defense": 64,
+        "physical": 67
+      }
+    },
+    {
+      "id": "c025",
+      "name": "Pixel Striker 25",
+      "rating": 66,
+      "position": "FW",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 65,
+        "shooting": 75,
+        "passing": 62,
+        "dribbling": 71,
+        "defense": 49,
+        "physical": 67
+      }
+    },
+    {
+      "id": "c026",
+      "name": "Pixel Midfielder 26",
+      "rating": 64,
+      "position": "MF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 63,
+        "shooting": 68,
+        "passing": 66,
+        "dribbling": 64,
+        "defense": 61,
+        "physical": 63
+      }
+    },
+    {
+      "id": "c027",
+      "name": "Pixel Defender 27",
+      "rating": 69,
+      "position": "DF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 68,
+        "shooting": 59,
+        "passing": 67,
+        "dribbling": 59,
+        "defense": 74,
+        "physical": 71
+      }
+    },
+    {
+      "id": "c028",
+      "name": "Pixel Keeper 28",
+      "rating": 64,
+      "position": "GK",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 52,
+        "shooting": 42,
+        "passing": 60,
+        "dribbling": 44,
+        "defense": 73,
+        "physical": 66
+      }
+    },
+    {
+      "id": "c029",
+      "name": "Pixel Striker 29",
+      "rating": 64,
+      "position": "FW",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 66,
+        "shooting": 69,
+        "passing": 64,
+        "dribbling": 71,
+        "defense": 53,
+        "physical": 63
+      }
+    },
+    {
+      "id": "c030",
+      "name": "Pixel Midfielder 30",
+      "rating": 64,
+      "position": "MF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 70,
+        "shooting": 66,
+        "passing": 65,
+        "dribbling": 68,
+        "defense": 61,
+        "physical": 67
+      }
+    },
+    {
+      "id": "c031",
+      "name": "Pixel Defender 31",
+      "rating": 60,
+      "position": "DF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 57,
+        "shooting": 47,
+        "passing": 55,
+        "dribbling": 53,
+        "defense": 67,
+        "physical": 64
+      }
+    },
+    {
+      "id": "c032",
+      "name": "Pixel Keeper 32",
+      "rating": 63,
+      "position": "GK",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 50,
+        "shooting": 38,
+        "passing": 54,
+        "dribbling": 47,
+        "defense": 63,
+        "physical": 68
+      }
+    },
+    {
+      "id": "c033",
+      "name": "Pixel Striker 33",
+      "rating": 68,
+      "position": "FW",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 67,
+        "shooting": 73,
+        "passing": 65,
+        "dribbling": 75,
+        "defense": 54,
+        "physical": 66
+      }
+    },
+    {
+      "id": "c034",
+      "name": "Pixel Midfielder 34",
+      "rating": 63,
+      "position": "MF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 61,
+        "shooting": 63,
+        "passing": 72,
+        "dribbling": 70,
+        "defense": 67,
+        "physical": 60
+      }
+    },
+    {
+      "id": "c035",
+      "name": "Pixel Defender 35",
+      "rating": 62,
+      "position": "DF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 66,
+        "shooting": 54,
+        "passing": 65,
+        "dribbling": 60,
+        "defense": 63,
+        "physical": 64
+      }
+    },
+    {
+      "id": "c036",
+      "name": "Pixel Keeper 36",
+      "rating": 61,
+      "position": "GK",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 54,
+        "shooting": 40,
+        "passing": 55,
+        "dribbling": 49,
+        "defense": 64,
+        "physical": 62
+      }
+    },
+    {
+      "id": "c037",
+      "name": "Pixel Striker 37",
+      "rating": 62,
+      "position": "FW",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 62,
+        "shooting": 62,
+        "passing": 55,
+        "dribbling": 62,
+        "defense": 50,
+        "physical": 61
+      }
+    },
+    {
+      "id": "c038",
+      "name": "Pixel Midfielder 38",
+      "rating": 64,
+      "position": "MF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 64,
+        "shooting": 60,
+        "passing": 66,
+        "dribbling": 69,
+        "defense": 59,
+        "physical": 63
+      }
+    },
+    {
+      "id": "c039",
+      "name": "Pixel Defender 39",
+      "rating": 68,
+      "position": "DF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 72,
+        "shooting": 53,
+        "passing": 68,
+        "dribbling": 66,
+        "defense": 77,
+        "physical": 73
+      }
+    },
+    {
+      "id": "c040",
+      "name": "Pixel Keeper 40",
+      "rating": 60,
+      "position": "GK",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 46,
+        "shooting": 40,
+        "passing": 58,
+        "dribbling": 48,
+        "defense": 65,
+        "physical": 63
+      }
+    },
+    {
+      "id": "c041",
+      "name": "Pixel Striker 41",
+      "rating": 63,
+      "position": "FW",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 66,
+        "shooting": 68,
+        "passing": 61,
+        "dribbling": 65,
+        "defense": 48,
+        "physical": 58
+      }
+    },
+    {
+      "id": "c042",
+      "name": "Pixel Midfielder 42",
+      "rating": 66,
+      "position": "MF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 64,
+        "shooting": 63,
+        "passing": 66,
+        "dribbling": 67,
+        "defense": 70,
+        "physical": 67
+      }
+    },
+    {
+      "id": "c043",
+      "name": "Pixel Defender 43",
+      "rating": 63,
+      "position": "DF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 59,
+        "shooting": 48,
+        "passing": 62,
+        "dribbling": 55,
+        "defense": 69,
+        "physical": 69
+      }
+    },
+    {
+      "id": "c044",
+      "name": "Pixel Keeper 44",
+      "rating": 63,
+      "position": "GK",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 56,
+        "shooting": 46,
+        "passing": 61,
+        "dribbling": 46,
+        "defense": 63,
+        "physical": 67
+      }
+    },
+    {
+      "id": "c045",
+      "name": "Pixel Striker 45",
+      "rating": 68,
+      "position": "FW",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 67,
+        "shooting": 70,
+        "passing": 63,
+        "dribbling": 70,
+        "defense": 53,
+        "physical": 64
+      }
+    },
+    {
+      "id": "c046",
+      "name": "Pixel Midfielder 46",
+      "rating": 66,
+      "position": "MF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 70,
+        "shooting": 61,
+        "passing": 72,
+        "dribbling": 66,
+        "defense": 68,
+        "physical": 66
+      }
+    },
+    {
+      "id": "c047",
+      "name": "Pixel Defender 47",
+      "rating": 66,
+      "position": "DF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 65,
+        "shooting": 59,
+        "passing": 66,
+        "dribbling": 65,
+        "defense": 74,
+        "physical": 66
+      }
+    },
+    {
+      "id": "c048",
+      "name": "Pixel Keeper 48",
+      "rating": 64,
+      "position": "GK",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 50,
+        "shooting": 47,
+        "passing": 57,
+        "dribbling": 53,
+        "defense": 67,
+        "physical": 68
+      }
+    },
+    {
+      "id": "c049",
+      "name": "Pixel Striker 49",
+      "rating": 69,
+      "position": "FW",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 69,
+        "shooting": 78,
+        "passing": 65,
+        "dribbling": 71,
+        "defense": 58,
+        "physical": 71
+      }
+    },
+    {
+      "id": "c050",
+      "name": "Pixel Midfielder 50",
+      "rating": 63,
+      "position": "MF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 69,
+        "shooting": 59,
+        "passing": 63,
+        "dribbling": 65,
+        "defense": 61,
+        "physical": 59
+      }
+    }
+  ],
+  "rare": [
+    {
+      "id": "r001",
+      "name": "Pixel Striker 01",
+      "rating": 79,
+      "position": "FW",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 78,
+        "shooting": 88,
+        "passing": 77,
+        "dribbling": 80,
+        "defense": 68,
+        "physical": 77
+      }
+    },
+    {
+      "id": "r002",
+      "name": "Pixel Midfielder 02",
+      "rating": 74,
+      "position": "MF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 77,
+        "shooting": 73,
+        "passing": 81,
+        "dribbling": 76,
+        "defense": 73,
+        "physical": 78
+      }
+    },
+    {
+      "id": "r003",
+      "name": "Pixel Defender 03",
+      "rating": 73,
+      "position": "DF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 68,
+        "shooting": 62,
+        "passing": 72,
+        "dribbling": 70,
+        "defense": 80,
+        "physical": 78
+      }
+    },
+    {
+      "id": "r004",
+      "name": "Pixel Keeper 04",
+      "rating": 79,
+      "position": "GK",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 71,
+        "shooting": 54,
+        "passing": 69,
+        "dribbling": 65,
+        "defense": 86,
+        "physical": 83
+      }
+    },
+    {
+      "id": "r005",
+      "name": "Pixel Striker 05",
+      "rating": 76,
+      "position": "FW",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 79,
+        "shooting": 85,
+        "passing": 76,
+        "dribbling": 76,
+        "defense": 57,
+        "physical": 73
+      }
+    },
+    {
+      "id": "r006",
+      "name": "Pixel Midfielder 06",
+      "rating": 76,
+      "position": "MF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 76,
+        "shooting": 75,
+        "passing": 82,
+        "dribbling": 78,
+        "defense": 80,
+        "physical": 79
+      }
+    },
+    {
+      "id": "r007",
+      "name": "Pixel Defender 07",
+      "rating": 79,
+      "position": "DF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 83,
+        "shooting": 70,
+        "passing": 77,
+        "dribbling": 70,
+        "defense": 86,
+        "physical": 83
+      }
+    },
+    {
+      "id": "r008",
+      "name": "Pixel Keeper 08",
+      "rating": 76,
+      "position": "GK",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 61,
+        "shooting": 54,
+        "passing": 66,
+        "dribbling": 60,
+        "defense": 76,
+        "physical": 78
+      }
+    },
+    {
+      "id": "r009",
+      "name": "Pixel Striker 09",
+      "rating": 72,
+      "position": "FW",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 73,
+        "shooting": 77,
+        "passing": 65,
+        "dribbling": 77,
+        "defense": 57,
+        "physical": 73
+      }
+    },
+    {
+      "id": "r010",
+      "name": "Pixel Midfielder 10",
+      "rating": 72,
+      "position": "MF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 73,
+        "shooting": 68,
+        "passing": 76,
+        "dribbling": 78,
+        "defense": 76,
+        "physical": 67
+      }
+    },
+    {
+      "id": "r011",
+      "name": "Pixel Defender 11",
+      "rating": 71,
+      "position": "DF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 72,
+        "shooting": 62,
+        "passing": 66,
+        "dribbling": 65,
+        "defense": 76,
+        "physical": 74
+      }
+    },
+    {
+      "id": "r012",
+      "name": "Pixel Keeper 12",
+      "rating": 70,
+      "position": "GK",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 64,
+        "shooting": 48,
+        "passing": 64,
+        "dribbling": 55,
+        "defense": 71,
+        "physical": 77
+      }
+    },
+    {
+      "id": "r013",
+      "name": "Pixel Striker 13",
+      "rating": 75,
+      "position": "FW",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 82,
+        "shooting": 84,
+        "passing": 66,
+        "dribbling": 78,
+        "defense": 58,
+        "physical": 75
+      }
+    },
+    {
+      "id": "r014",
+      "name": "Pixel Midfielder 14",
+      "rating": 72,
+      "position": "MF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 77,
+        "shooting": 74,
+        "passing": 78,
+        "dribbling": 77,
+        "defense": 68,
+        "physical": 76
+      }
+    },
+    {
+      "id": "r015",
+      "name": "Pixel Defender 15",
+      "rating": 71,
+      "position": "DF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 68,
+        "shooting": 57,
+        "passing": 72,
+        "dribbling": 67,
+        "defense": 74,
+        "physical": 76
+      }
+    },
+    {
+      "id": "r016",
+      "name": "Pixel Keeper 16",
+      "rating": 73,
+      "position": "GK",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 62,
+        "shooting": 52,
+        "passing": 66,
+        "dribbling": 57,
+        "defense": 75,
+        "physical": 74
+      }
+    },
+    {
+      "id": "r017",
+      "name": "Pixel Striker 17",
+      "rating": 74,
+      "position": "FW",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 81,
+        "shooting": 77,
+        "passing": 68,
+        "dribbling": 75,
+        "defense": 62,
+        "physical": 72
+      }
+    },
+    {
+      "id": "r018",
+      "name": "Pixel Midfielder 18",
+      "rating": 76,
+      "position": "MF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 78,
+        "shooting": 73,
+        "passing": 81,
+        "dribbling": 82,
+        "defense": 80,
+        "physical": 73
+      }
+    },
+    {
+      "id": "r019",
+      "name": "Pixel Defender 19",
+      "rating": 78,
+      "position": "DF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 75,
+        "shooting": 64,
+        "passing": 77,
+        "dribbling": 69,
+        "defense": 85,
+        "physical": 83
+      }
+    },
+    {
+      "id": "r020",
+      "name": "Pixel Keeper 20",
+      "rating": 79,
+      "position": "GK",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 65,
+        "shooting": 63,
+        "passing": 69,
+        "dribbling": 62,
+        "defense": 80,
+        "physical": 80
+      }
+    },
+    {
+      "id": "r021",
+      "name": "Pixel Striker 21",
+      "rating": 73,
+      "position": "FW",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 78,
+        "shooting": 75,
+        "passing": 64,
+        "dribbling": 78,
+        "defense": 62,
+        "physical": 68
+      }
+    },
+    {
+      "id": "r022",
+      "name": "Pixel Midfielder 22",
+      "rating": 74,
+      "position": "MF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 79,
+        "shooting": 76,
+        "passing": 80,
+        "dribbling": 77,
+        "defense": 73,
+        "physical": 69
+      }
+    },
+    {
+      "id": "r023",
+      "name": "Pixel Defender 23",
+      "rating": 72,
+      "position": "DF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 75,
+        "shooting": 58,
+        "passing": 72,
+        "dribbling": 67,
+        "defense": 75,
+        "physical": 75
+      }
+    },
+    {
+      "id": "r024",
+      "name": "Pixel Keeper 24",
+      "rating": 72,
+      "position": "GK",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 65,
+        "shooting": 52,
+        "passing": 64,
+        "dribbling": 54,
+        "defense": 78,
+        "physical": 77
+      }
+    },
+    {
+      "id": "r025",
+      "name": "Pixel Striker 25",
+      "rating": 78,
+      "position": "FW",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 83,
+        "shooting": 82,
+        "passing": 69,
+        "dribbling": 78,
+        "defense": 63,
+        "physical": 80
+      }
+    },
+    {
+      "id": "r026",
+      "name": "Pixel Midfielder 26",
+      "rating": 74,
+      "position": "MF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 73,
+        "shooting": 73,
+        "passing": 81,
+        "dribbling": 74,
+        "defense": 76,
+        "physical": 74
+      }
+    },
+    {
+      "id": "r027",
+      "name": "Pixel Defender 27",
+      "rating": 77,
+      "position": "DF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 74,
+        "shooting": 62,
+        "passing": 72,
+        "dribbling": 70,
+        "defense": 81,
+        "physical": 81
+      }
+    },
+    {
+      "id": "r028",
+      "name": "Pixel Keeper 28",
+      "rating": 79,
+      "position": "GK",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 70,
+        "shooting": 60,
+        "passing": 77,
+        "dribbling": 63,
+        "defense": 84,
+        "physical": 84
+      }
+    },
+    {
+      "id": "r029",
+      "name": "Pixel Striker 29",
+      "rating": 79,
+      "position": "FW",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 77,
+        "shooting": 79,
+        "passing": 72,
+        "dribbling": 84,
+        "defense": 60,
+        "physical": 82
+      }
+    },
+    {
+      "id": "r030",
+      "name": "Pixel Midfielder 30",
+      "rating": 74,
+      "position": "MF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 72,
+        "shooting": 71,
+        "passing": 83,
+        "dribbling": 76,
+        "defense": 74,
+        "physical": 78
+      }
+    },
+    {
+      "id": "r031",
+      "name": "Pixel Defender 31",
+      "rating": 78,
+      "position": "DF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 77,
+        "shooting": 63,
+        "passing": 82,
+        "dribbling": 72,
+        "defense": 78,
+        "physical": 84
+      }
+    },
+    {
+      "id": "r032",
+      "name": "Pixel Keeper 32",
+      "rating": 76,
+      "position": "GK",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 68,
+        "shooting": 58,
+        "passing": 71,
+        "dribbling": 60,
+        "defense": 84,
+        "physical": 77
+      }
+    },
+    {
+      "id": "r033",
+      "name": "Pixel Striker 33",
+      "rating": 71,
+      "position": "FW",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 78,
+        "shooting": 71,
+        "passing": 63,
+        "dribbling": 72,
+        "defense": 53,
+        "physical": 66
+      }
+    },
+    {
+      "id": "r034",
+      "name": "Pixel Midfielder 34",
+      "rating": 79,
+      "position": "MF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 81,
+        "shooting": 74,
+        "passing": 81,
+        "dribbling": 83,
+        "defense": 83,
+        "physical": 80
+      }
+    },
+    {
+      "id": "r035",
+      "name": "Pixel Defender 35",
+      "rating": 70,
+      "position": "DF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 74,
+        "shooting": 59,
+        "passing": 74,
+        "dribbling": 68,
+        "defense": 78,
+        "physical": 73
+      }
+    },
+    {
+      "id": "r036",
+      "name": "Pixel Keeper 36",
+      "rating": 72,
+      "position": "GK",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 62,
+        "shooting": 54,
+        "passing": 63,
+        "dribbling": 56,
+        "defense": 72,
+        "physical": 77
+      }
+    },
+    {
+      "id": "r037",
+      "name": "Pixel Striker 37",
+      "rating": 72,
+      "position": "FW",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 77,
+        "shooting": 73,
+        "passing": 67,
+        "dribbling": 77,
+        "defense": 53,
+        "physical": 76
+      }
+    },
+    {
+      "id": "r038",
+      "name": "Pixel Midfielder 38",
+      "rating": 71,
+      "position": "MF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 72,
+        "shooting": 68,
+        "passing": 79,
+        "dribbling": 73,
+        "defense": 72,
+        "physical": 67
+      }
+    },
+    {
+      "id": "r039",
+      "name": "Pixel Defender 39",
+      "rating": 72,
+      "position": "DF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 68,
+        "shooting": 66,
+        "passing": 67,
+        "dribbling": 68,
+        "defense": 78,
+        "physical": 79
+      }
+    },
+    {
+      "id": "r040",
+      "name": "Pixel Keeper 40",
+      "rating": 76,
+      "position": "GK",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 62,
+        "shooting": 56,
+        "passing": 69,
+        "dribbling": 65,
+        "defense": 77,
+        "physical": 77
+      }
+    }
+  ],
+  "epic": [
+    {
+      "id": "e001",
+      "name": "Pixel Striker 01",
+      "rating": 87,
+      "position": "FW",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 85,
+        "shooting": 89,
+        "passing": 85,
+        "dribbling": 91,
+        "defense": 67,
+        "physical": 83
+      }
+    },
+    {
+      "id": "e002",
+      "name": "Pixel Midfielder 02",
+      "rating": 80,
+      "position": "MF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 86,
+        "shooting": 80,
+        "passing": 88,
+        "dribbling": 85,
+        "defense": 75,
+        "physical": 80
+      }
+    },
+    {
+      "id": "e003",
+      "name": "Pixel Defender 03",
+      "rating": 84,
+      "position": "DF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 79,
+        "shooting": 72,
+        "passing": 85,
+        "dribbling": 83,
+        "defense": 86,
+        "physical": 86
+      }
+    },
+    {
+      "id": "e004",
+      "name": "Pixel Keeper 04",
+      "rating": 85,
+      "position": "GK",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 77,
+        "shooting": 60,
+        "passing": 75,
+        "dribbling": 65,
+        "defense": 93,
+        "physical": 87
+      }
+    },
+    {
+      "id": "e005",
+      "name": "Pixel Striker 05",
+      "rating": 87,
+      "position": "FW",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 88,
+        "shooting": 94,
+        "passing": 82,
+        "dribbling": 92,
+        "defense": 70,
+        "physical": 90
+      }
+    },
+    {
+      "id": "e006",
+      "name": "Pixel Midfielder 06",
+      "rating": 86,
+      "position": "MF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 89,
+        "shooting": 82,
+        "passing": 86,
+        "dribbling": 86,
+        "defense": 90,
+        "physical": 87
+      }
+    },
+    {
+      "id": "e007",
+      "name": "Pixel Defender 07",
+      "rating": 80,
+      "position": "DF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 79,
+        "shooting": 73,
+        "passing": 81,
+        "dribbling": 76,
+        "defense": 85,
+        "physical": 86
+      }
+    },
+    {
+      "id": "e008",
+      "name": "Pixel Keeper 08",
+      "rating": 85,
+      "position": "GK",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 76,
+        "shooting": 63,
+        "passing": 77,
+        "dribbling": 66,
+        "defense": 86,
+        "physical": 89
+      }
+    },
+    {
+      "id": "e009",
+      "name": "Pixel Striker 09",
+      "rating": 89,
+      "position": "FW",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 87,
+        "shooting": 96,
+        "passing": 82,
+        "dribbling": 93,
+        "defense": 78,
+        "physical": 88
+      }
+    },
+    {
+      "id": "e010",
+      "name": "Pixel Midfielder 10",
+      "rating": 87,
+      "position": "MF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 93,
+        "shooting": 86,
+        "passing": 88,
+        "dribbling": 93,
+        "defense": 91,
+        "physical": 85
+      }
+    },
+    {
+      "id": "e011",
+      "name": "Pixel Defender 11",
+      "rating": 80,
+      "position": "DF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 79,
+        "shooting": 65,
+        "passing": 78,
+        "dribbling": 77,
+        "defense": 86,
+        "physical": 82
+      }
+    },
+    {
+      "id": "e012",
+      "name": "Pixel Keeper 12",
+      "rating": 86,
+      "position": "GK",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 77,
+        "shooting": 67,
+        "passing": 81,
+        "dribbling": 70,
+        "defense": 91,
+        "physical": 91
+      }
+    },
+    {
+      "id": "e013",
+      "name": "Pixel Striker 13",
+      "rating": 83,
+      "position": "FW",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 90,
+        "shooting": 91,
+        "passing": 74,
+        "dribbling": 85,
+        "defense": 68,
+        "physical": 83
+      }
+    },
+    {
+      "id": "e014",
+      "name": "Pixel Midfielder 14",
+      "rating": 83,
+      "position": "MF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 83,
+        "shooting": 78,
+        "passing": 87,
+        "dribbling": 84,
+        "defense": 87,
+        "physical": 82
+      }
+    },
+    {
+      "id": "e015",
+      "name": "Pixel Defender 15",
+      "rating": 89,
+      "position": "DF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 93,
+        "shooting": 82,
+        "passing": 92,
+        "dribbling": 83,
+        "defense": 95,
+        "physical": 90
+      }
+    },
+    {
+      "id": "e016",
+      "name": "Pixel Keeper 16",
+      "rating": 84,
+      "position": "GK",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 76,
+        "shooting": 66,
+        "passing": 83,
+        "dribbling": 69,
+        "defense": 91,
+        "physical": 84
+      }
+    },
+    {
+      "id": "e017",
+      "name": "Pixel Striker 17",
+      "rating": 85,
+      "position": "FW",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 92,
+        "shooting": 92,
+        "passing": 82,
+        "dribbling": 91,
+        "defense": 66,
+        "physical": 89
+      }
+    },
+    {
+      "id": "e018",
+      "name": "Pixel Midfielder 18",
+      "rating": 87,
+      "position": "MF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 85,
+        "shooting": 86,
+        "passing": 95,
+        "dribbling": 90,
+        "defense": 87,
+        "physical": 90
+      }
+    },
+    {
+      "id": "e019",
+      "name": "Pixel Defender 19",
+      "rating": 84,
+      "position": "DF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 84,
+        "shooting": 78,
+        "passing": 85,
+        "dribbling": 82,
+        "defense": 87,
+        "physical": 91
+      }
+    },
+    {
+      "id": "e020",
+      "name": "Pixel Keeper 20",
+      "rating": 89,
+      "position": "GK",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 78,
+        "shooting": 65,
+        "passing": 83,
+        "dribbling": 77,
+        "defense": 90,
+        "physical": 90
+      }
+    },
+    {
+      "id": "e021",
+      "name": "Pixel Striker 21",
+      "rating": 81,
+      "position": "FW",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 79,
+        "shooting": 84,
+        "passing": 73,
+        "dribbling": 84,
+        "defense": 61,
+        "physical": 82
+      }
+    },
+    {
+      "id": "e022",
+      "name": "Pixel Midfielder 22",
+      "rating": 88,
+      "position": "MF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 92,
+        "shooting": 92,
+        "passing": 93,
+        "dribbling": 92,
+        "defense": 92,
+        "physical": 91
+      }
+    },
+    {
+      "id": "e023",
+      "name": "Pixel Defender 23",
+      "rating": 87,
+      "position": "DF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 82,
+        "shooting": 74,
+        "passing": 83,
+        "dribbling": 83,
+        "defense": 91,
+        "physical": 94
+      }
+    },
+    {
+      "id": "e024",
+      "name": "Pixel Keeper 24",
+      "rating": 87,
+      "position": "GK",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 79,
+        "shooting": 64,
+        "passing": 77,
+        "dribbling": 74,
+        "defense": 89,
+        "physical": 87
+      }
+    },
+    {
+      "id": "e025",
+      "name": "Pixel Striker 25",
+      "rating": 87,
+      "position": "FW",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 87,
+        "shooting": 93,
+        "passing": 85,
+        "dribbling": 89,
+        "defense": 70,
+        "physical": 82
+      }
+    },
+    {
+      "id": "e026",
+      "name": "Pixel Midfielder 26",
+      "rating": 86,
+      "position": "MF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 92,
+        "shooting": 84,
+        "passing": 90,
+        "dribbling": 90,
+        "defense": 83,
+        "physical": 88
+      }
+    },
+    {
+      "id": "e027",
+      "name": "Pixel Defender 27",
+      "rating": 81,
+      "position": "DF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 81,
+        "shooting": 69,
+        "passing": 80,
+        "dribbling": 73,
+        "defense": 85,
+        "physical": 81
+      }
+    },
+    {
+      "id": "e028",
+      "name": "Pixel Keeper 28",
+      "rating": 89,
+      "position": "GK",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 76,
+        "shooting": 69,
+        "passing": 81,
+        "dribbling": 75,
+        "defense": 95,
+        "physical": 91
+      }
+    },
+    {
+      "id": "e029",
+      "name": "Pixel Striker 29",
+      "rating": 88,
+      "position": "FW",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 90,
+        "shooting": 94,
+        "passing": 88,
+        "dribbling": 95,
+        "defense": 75,
+        "physical": 85
+      }
+    },
+    {
+      "id": "e030",
+      "name": "Pixel Midfielder 30",
+      "rating": 87,
+      "position": "MF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 87,
+        "shooting": 90,
+        "passing": 92,
+        "dribbling": 93,
+        "defense": 91,
+        "physical": 85
+      }
+    }
+  ],
+  "legendary": [
+    {
+      "id": "l001",
+      "name": "Pixel Striker 01",
+      "rating": 91,
+      "position": "FW",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 93,
+        "shooting": 99,
+        "passing": 89,
+        "dribbling": 97,
+        "defense": 79,
+        "physical": 95
+      }
+    },
+    {
+      "id": "l002",
+      "name": "Pixel Midfielder 02",
+      "rating": 97,
+      "position": "MF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 99,
+        "shooting": 97,
+        "passing": 99,
+        "dribbling": 99,
+        "defense": 95,
+        "physical": 99
+      }
+    },
+    {
+      "id": "l003",
+      "name": "Pixel Defender 03",
+      "rating": 94,
+      "position": "DF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 91,
+        "shooting": 83,
+        "passing": 91,
+        "dribbling": 92,
+        "defense": 99,
+        "physical": 97
+      }
+    },
+    {
+      "id": "l004",
+      "name": "Pixel Keeper 04",
+      "rating": 94,
+      "position": "GK",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 85,
+        "shooting": 70,
+        "passing": 93,
+        "dribbling": 79,
+        "defense": 96,
+        "physical": 95
+      }
+    },
+    {
+      "id": "l005",
+      "name": "Pixel Striker 05",
+      "rating": 90,
+      "position": "FW",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 89,
+        "shooting": 96,
+        "passing": 86,
+        "dribbling": 94,
+        "defense": 78,
+        "physical": 93
+      }
+    },
+    {
+      "id": "l006",
+      "name": "Pixel Midfielder 06",
+      "rating": 91,
+      "position": "MF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 94,
+        "shooting": 86,
+        "passing": 97,
+        "dribbling": 98,
+        "defense": 88,
+        "physical": 92
+      }
+    },
+    {
+      "id": "l007",
+      "name": "Pixel Defender 07",
+      "rating": 93,
+      "position": "DF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 97,
+        "shooting": 81,
+        "passing": 95,
+        "dribbling": 84,
+        "defense": 95,
+        "physical": 93
+      }
+    },
+    {
+      "id": "l008",
+      "name": "Pixel Keeper 08",
+      "rating": 99,
+      "position": "GK",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 90,
+        "shooting": 82,
+        "passing": 93,
+        "dribbling": 83,
+        "defense": 99,
+        "physical": 99
+      }
+    },
+    {
+      "id": "l009",
+      "name": "Pixel Striker 09",
+      "rating": 98,
+      "position": "FW",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 99,
+        "shooting": 99,
+        "passing": 95,
+        "dribbling": 99,
+        "defense": 87,
+        "physical": 95
+      }
+    },
+    {
+      "id": "l010",
+      "name": "Pixel Midfielder 10",
+      "rating": 97,
+      "position": "MF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 99,
+        "shooting": 94,
+        "passing": 99,
+        "dribbling": 99,
+        "defense": 96,
+        "physical": 92
+      }
+    },
+    {
+      "id": "l011",
+      "name": "Pixel Defender 11",
+      "rating": 97,
+      "position": "DF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 93,
+        "shooting": 91,
+        "passing": 92,
+        "dribbling": 88,
+        "defense": 99,
+        "physical": 99
+      }
+    },
+    {
+      "id": "l012",
+      "name": "Pixel Keeper 12",
+      "rating": 94,
+      "position": "GK",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 83,
+        "shooting": 69,
+        "passing": 84,
+        "dribbling": 83,
+        "defense": 99,
+        "physical": 96
+      }
+    },
+    {
+      "id": "l013",
+      "name": "Pixel Striker 13",
+      "rating": 90,
+      "position": "FW",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 93,
+        "shooting": 96,
+        "passing": 82,
+        "dribbling": 92,
+        "defense": 73,
+        "physical": 91
+      }
+    },
+    {
+      "id": "l014",
+      "name": "Pixel Midfielder 14",
+      "rating": 92,
+      "position": "MF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 94,
+        "shooting": 91,
+        "passing": 99,
+        "dribbling": 98,
+        "defense": 88,
+        "physical": 90
+      }
+    },
+    {
+      "id": "l015",
+      "name": "Pixel Defender 15",
+      "rating": 90,
+      "position": "DF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 92,
+        "shooting": 83,
+        "passing": 89,
+        "dribbling": 83,
+        "defense": 95,
+        "physical": 94
+      }
+    },
+    {
+      "id": "l016",
+      "name": "Pixel Keeper 16",
+      "rating": 94,
+      "position": "GK",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 82,
+        "shooting": 75,
+        "passing": 86,
+        "dribbling": 83,
+        "defense": 99,
+        "physical": 94
+      }
+    },
+    {
+      "id": "l017",
+      "name": "Pixel Striker 17",
+      "rating": 92,
+      "position": "FW",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 90,
+        "shooting": 94,
+        "passing": 92,
+        "dribbling": 98,
+        "defense": 75,
+        "physical": 88
+      }
+    },
+    {
+      "id": "l018",
+      "name": "Pixel Midfielder 18",
+      "rating": 99,
+      "position": "MF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 99,
+        "shooting": 99,
+        "passing": 99,
+        "dribbling": 99,
+        "defense": 97,
+        "physical": 97
+      }
+    },
+    {
+      "id": "l019",
+      "name": "Pixel Defender 19",
+      "rating": 90,
+      "position": "DF",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 93,
+        "shooting": 79,
+        "passing": 89,
+        "dribbling": 89,
+        "defense": 95,
+        "physical": 93
+      }
+    },
+    {
+      "id": "l020",
+      "name": "Pixel Keeper 20",
+      "rating": 98,
+      "position": "GK",
+      "nation": "PIX",
+      "club": "FCB",
+      "stats": {
+        "pace": 85,
+        "shooting": 74,
+        "passing": 90,
+        "dribbling": 79,
+        "defense": 99,
+        "physical": 99
+      }
+    }
+  ]
+}
