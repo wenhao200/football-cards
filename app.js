@@ -56,9 +56,10 @@ async function revealSingleCard(stage, rarity, players, index = 0, total = 1) {
   const spacing = 140;
   const totalWidth = (total - 1) * spacing;
   const baseOffset = -totalWidth / 2 + index * spacing;
-  card.style.left = `calc(50% + ${baseOffset}px)`;
+  card.style.left = '50%';
   card.style.top = '50%';
-  card.style.transform = 'translateY(-50%)';
+  card.style.transform = 'translate(-50%, -50%)';
+  card.style.marginLeft = `${baseOffset}px`;
   card.style.margin = '0';
 
   stage.appendChild(card);
