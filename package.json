@@ -1,0 +1,9 @@
+{
+  "name": "pixel-football-cards",
+  "version": "0.1.0",
+  "description": "Pixel art football trading card pack opening web page",
+  "scripts": {
+    "test": "node --test tests/**/*.test.js"
+  },
+  "type": "module"
+}
