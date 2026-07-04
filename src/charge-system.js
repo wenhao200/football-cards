@@ -1,14 +1,28 @@
 const CHARGE_DURATION = 1500; // ms
 
+let abortController = null;
+let chargeFill = null;
+
 export function initChargeSystem(packElement, appElement, onChargeComplete) {
+  // Remove any previously attached global listeners so repeated calls don't stack.
+  if (abortController) {
+    abortController.abort();
+  }
+  abortController = new AbortController();
+  const { signal } = abortController;
+
+  // Create a single charge bar on first call.
+  if (!chargeFill) {
+    const chargeBar = document.createElement('div');
+    chargeBar.className = 'charge-bar';
+    chargeBar.innerHTML = '<div class="charge-fill"></div>';
+    appElement.appendChild(chargeBar);
+    chargeFill = chargeBar.querySelector('.charge-fill');
+  }
+
   let charging = false;
   let chargeStartTime = 0;
   let animationFrame = null;
-  const chargeBar = document.createElement('div');
-  chargeBar.className = 'charge-bar';
-  chargeBar.innerHTML = '<div class="charge-fill"></div>';
-  appElement.appendChild(chargeBar);
-  const chargeFill = chargeBar.querySelector('.charge-fill');
 
   function updateCharge(timestamp) {
     if (!charging) return;
@@ -51,14 +65,14 @@ export function initChargeSystem(packElement, appElement, onChargeComplete) {
       e.preventDefault();
       startCharge();
     }
-  });
+  }, { signal });
 
   window.addEventListener('keyup', (e) => {
     if (e.code === 'Space') {
       e.preventDefault();
       releaseCharge();
     }
-  });
+  }, { signal });
 
   return { startCharge, releaseCharge };
 }
