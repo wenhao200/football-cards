@@ -10,8 +10,17 @@
 </head>
 <body>
   <div id="app">
-    <h1>⚽ 像素球星卡</h1>
-    <p>长按空格开包</p>
+    <header class="game-header">
+      <h1>⚽ 像素球星卡</h1>
+      <p class="hint">长按空格开包 · C 收藏 · R 重置</p>
+    </header>
+    <main class="game-stage" id="game-stage"></main>
+    <footer class="game-footer">
+      <div class="charge-bar" id="charge-bar">
+        <div class="charge-fill" id="charge-fill"></div>
+      </div>
+      <div class="stats-bar" id="stats-bar"></div>
+    </footer>
   </div>
   <script type="module" src="app.js"></script>
 </body>

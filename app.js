@@ -26,75 +26,69 @@ async function loadPlayers() {
   return response.json();
 }
 
-function updateStats(appElement, state, players) {
-  let stats = appElement.querySelector('.stats-bar');
-  if (!stats) {
-    stats = document.createElement('div');
-    stats.className = 'stats-bar';
-    appElement.appendChild(stats);
-  }
+function updateStats(statsBar, state, players) {
   const progress = getCollectionProgress(state, players);
-  stats.innerHTML = `已抽 ${state.packsOpened} 包   收藏 ${progress.collected} / ${progress.total}`;
+  statsBar.textContent = `已抽 ${state.packsOpened} 包   收藏 ${progress.collected} / ${progress.total}`;
 }
 
-function clearBoard(appElement) {
-  appElement.querySelectorAll('.pack').forEach(el => el.remove());
-  appElement.querySelectorAll('.card').forEach(el => el.remove());
+function clearStage(stage) {
+  stage.querySelectorAll('.pack').forEach(el => el.remove());
+  stage.querySelectorAll('.card').forEach(el => el.remove());
 }
 
-async function openPack(appElement, packElement, rarity, players) {
+async function openPack(stage, packElement, rarity, players, statsBar) {
   if (isOpening) return;
   isOpening = true;
 
   packElement.remove();
 
-  flashScreen(appElement, explosionColors[rarity]);
-  await createExplosion(appElement, explosionColors[rarity], intensity[rarity]);
+  flashScreen(stage, explosionColors[rarity]);
+  await createExplosion(stage, explosionColors[rarity], intensity[rarity]);
 
   const player = drawCard(rarity, players);
   const card = renderCard({ ...player, rarity });
-  card.style.left = '270px';
-  card.style.top = '110px';
-  appElement.appendChild(card);
+  stage.appendChild(card);
 
   await revealCard(card, rarity);
 
   const state = loadState();
   addToCollection(state, player.id);
   incrementPacksOpened(state);
-  updateStats(appElement, state, players);
+  updateStats(statsBar, state, players);
 
   setTimeout(() => {
     isOpening = false;
-    startNewPack(appElement, players);
+    startNewPack(stage, players, statsBar);
   }, 1500);
 }
 
-function startNewPack(appElement, players) {
+function startNewPack(stage, players, statsBar) {
   if (isOpening) return;
 
-  clearBoard(appElement);
+  clearStage(stage);
 
   const rarity = generatePackRarity();
   const pack = renderPack(rarity);
-  appElement.appendChild(pack);
+  stage.appendChild(pack);
 
-  initChargeSystem(pack, appElement, () => {
-    openPack(appElement, pack, rarity, players);
+  const chargeFill = document.getElementById('charge-fill');
+  initChargeSystem(pack, stage, chargeFill, () => {
+    openPack(stage, pack, rarity, players, statsBar);
   });
 }
 
 async function init() {
-  const app = document.getElementById('app');
+  const stage = document.getElementById('game-stage');
+  const statsBar = document.getElementById('stats-bar');
   const players = await loadPlayers();
 
-  updateStats(app, loadState(), players);
-  startNewPack(app, players);
+  updateStats(statsBar, loadState(), players);
+  startNewPack(stage, players, statsBar);
 
   window.addEventListener('keydown', (e) => {
     if (e.code === 'KeyC') {
       const state = loadState();
-      showCollection(app, state, players);
+      showCollection(stage, state, players);
     }
     if (e.code === 'KeyR') {
       if (confirm('确定要清空收藏进度吗？')) {

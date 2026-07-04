@@ -10,59 +10,95 @@
   image-rendering: crisp-edges;
 }
 
-body {
+html, body {
   margin: 0;
   padding: 0;
+  width: 100%;
+  height: 100%;
   background: var(--bg-color);
   color: var(--text-color);
   font-family: 'Press Start 2P', monospace;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  min-height: 100vh;
   overflow: hidden;
 }
 
 #app {
-  width: 640px;
-  height: 360px;
-  border: 4px solid var(--text-color);
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
   position: relative;
-  background: #16213e;
-  padding: 16px;
-  transform-origin: center center;
+  background: radial-gradient(ellipse at center, #1a2a4a 0%, #0f0f1e 100%);
 }
 
-/* Task 4: Pack styles */
+.game-header {
+  flex: 0 0 auto;
+  padding: 3vh 4vw;
+  text-align: center;
+  z-index: 10;
+}
+
+.game-header h1 {
+  margin: 0 0 1vh;
+  font-size: clamp(16px, 4vw, 36px);
+  text-shadow: 0 2px 4px rgba(0,0,0,0.8);
+}
+
+.game-header .hint {
+  margin: 0;
+  font-size: clamp(8px, 1.5vw, 12px);
+  opacity: 0.8;
+}
+
+.game-stage {
+  flex: 1 1 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  min-height: 0;
+  z-index: 5;
+}
+
+.game-footer {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2vh;
+  padding: 2vh 4vw 4vh;
+  z-index: 10;
+}
+
+/* Pack styles */
 .pack {
-  width: 128px;
-  height: 176px;
+  width: min(30vh, 220px);
+  height: min(40vh, 300px);
   background: linear-gradient(180deg, #2a2a4a 0%, #1a1a2e 100%);
-  border: 4px solid;
-  border-radius: 4px;
+  border: min(1vh, 6px) solid;
+  border-radius: 8px;
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
   align-items: center;
-  padding: 10px;
-  margin: 0 auto;
+  padding: 2vh;
   position: relative;
   transition: transform 0.1s;
-  box-shadow: inset 0 0 12px rgba(0,0,0,0.5);
+  box-shadow: inset 0 0 24px rgba(0,0,0,0.5);
 }
 
 .pack-sprite {
-  width: 80px;
-  height: 104px;
-  margin: 4px 0;
+  width: min(20vh, 140px);
+  height: min(26vh, 182px);
+  margin: 1vh 0;
   image-rendering: pixelated;
   image-rendering: crisp-edges;
 }
 
 .pack-label {
-  font-size: 9px;
+  font-size: clamp(10px, 2vh, 16px);
   text-align: center;
-  margin-top: 4px;
+  margin-top: 1vh;
   text-shadow: 0 1px 2px rgba(0,0,0,0.8);
 }
 
@@ -72,19 +108,19 @@ body {
 
 @keyframes shake {
   0% { transform: translate(0, 0) rotate(0deg); }
-  25% { transform: translate(2px, 2px) rotate(1deg); }
-  50% { transform: translate(-2px, -2px) rotate(-1deg); }
-  75% { transform: translate(2px, -2px) rotate(1deg); }
+  25% { transform: translate(4px, 4px) rotate(1deg); }
+  50% { transform: translate(-4px, -4px) rotate(-1deg); }
+  75% { transform: translate(4px, -4px) rotate(1deg); }
   100% { transform: translate(0, 0) rotate(0deg); }
 }
 
-/* Task 5: Charge system styles */
+/* Charge system styles */
 .charge-bar {
-  width: 200px;
-  height: 12px;
+  width: min(50vw, 300px);
+  height: min(3vh, 18px);
   border: 2px solid var(--text-color);
-  margin: 20px auto 0;
   background: #000;
+  position: relative;
 }
 
 .charge-fill {
@@ -100,44 +136,51 @@ body {
 
 @keyframes screen-shake {
   0% { transform: translate(0, 0); }
-  25% { transform: translate(1px, 1px); }
-  50% { transform: translate(-1px, -1px); }
-  75% { transform: translate(1px, -1px); }
+  25% { transform: translate(2px, 2px); }
+  50% { transform: translate(-2px, -2px); }
+  75% { transform: translate(2px, -2px); }
   100% { transform: translate(0, 0); }
 }
 
-/* Task 6: Card styles */
+/* Card styles */
 .card {
-  width: 100px;
-  height: 140px;
-  background: #2a2a4a;
-  border: 3px solid;
-  padding: 8px;
+  width: min(24vh, 180px);
+  height: min(34vh, 255px);
+  background: linear-gradient(180deg, #2a2a4a 0%, #1a1a2e 100%);
+  border: min(0.8vh, 5px) solid;
+  border-radius: 6px;
+  padding: 1.5vh;
   display: flex;
   flex-direction: column;
   align-items: center;
-  font-size: 8px;
+  font-size: clamp(8px, 1.8vh, 14px);
   position: absolute;
   transform-style: preserve-3d;
   backface-visibility: hidden;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.6);
 }
 
 .card-header {
   width: 100%;
   display: flex;
   justify-content: space-between;
+  align-items: flex-start;
 }
 
 .card-rating {
-  font-size: 16px;
+  font-size: clamp(18px, 5vh, 36px);
+}
+
+.card-position {
+  font-size: clamp(8px, 2vh, 14px);
 }
 
 .card-avatar {
-  width: 56px;
-  height: 56px;
+  width: min(14vh, 100px);
+  height: min(14vh, 100px);
   background: #1a1a2e;
   border: 2px solid rgba(255,255,255,0.1);
-  margin: 4px 0;
+  margin: 1vh 0;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -153,32 +196,33 @@ body {
 
 .card-name {
   text-align: center;
-  font-size: 7px;
+  font-size: clamp(8px, 1.8vh, 14px);
   line-height: 1.4;
+  margin-bottom: 0.5vh;
 }
 
 .card-info {
   width: 100%;
   display: flex;
   justify-content: space-between;
-  font-size: 6px;
+  font-size: clamp(6px, 1.4vh, 10px);
 }
 
 .card-stats {
   width: 100%;
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 2px;
-  margin-top: 4px;
+  gap: 0.5vh;
+  margin-top: 1vh;
 }
 
 .stat {
   display: flex;
   justify-content: space-between;
-  font-size: 6px;
+  font-size: clamp(6px, 1.4vh, 10px);
 }
 
-/* Task 8: Card reveal styles */
+/* Card reveal styles */
 .card {
   transition: transform 0.3s ease-in-out;
   transform-style: preserve-3d;
@@ -194,7 +238,7 @@ body {
   100% { transform: scale(1) rotateY(0deg); }
 }
 
-/* Task 7: Effects styles */
+/* Effects styles */
 .effects-canvas {
   position: absolute;
   top: 0;
@@ -216,7 +260,7 @@ body {
   pointer-events: none;
 }
 
-/* Task 9: Collection styles */
+/* Collection styles */
 .collection-overlay {
   position: absolute;
   top: 0;
@@ -225,7 +269,7 @@ body {
   height: 100%;
   background: #1a1a2e;
   z-index: 200;
-  padding: 16px;
+  padding: 3vh 4vw;
   overflow-y: auto;
 }
 
@@ -233,20 +277,20 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 12px;
+  margin-bottom: 2vh;
 }
 
 .collection-filters {
   display: flex;
-  gap: 8px;
-  margin-bottom: 12px;
+  gap: 1vw;
+  margin-bottom: 2vh;
   flex-wrap: wrap;
 }
 
 .collection-filters button {
   font-family: inherit;
-  font-size: 7px;
-  padding: 4px 8px;
+  font-size: clamp(8px, 1.5vh, 12px);
+  padding: 1vh 2vw;
   background: #2a2a4a;
   border: 2px solid var(--text-color);
   color: var(--text-color);
@@ -255,8 +299,8 @@ body {
 
 .collection-grid {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 8px;
+  grid-template-columns: repeat(auto-fill, minmax(min(16vh, 120px), 1fr));
+  gap: 2vh;
 }
 
 .collection-cell .card {
@@ -266,19 +310,14 @@ body {
   aspect-ratio: 100/140;
 }
 
-/* Task 10: Stats bar */
+/* Stats bar */
 .stats-bar {
-  position: absolute;
-  bottom: 12px;
-  left: 0;
-  width: 100%;
+  font-size: clamp(10px, 2vh, 16px);
   text-align: center;
-  font-size: 8px;
-  z-index: 100;
-  pointer-events: none;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.8);
 }
 
-/* Task 10: CRT effects */
+/* CRT effects */
 #app::before {
   content: '';
   position: absolute;

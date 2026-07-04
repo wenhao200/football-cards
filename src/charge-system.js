@@ -1,9 +1,8 @@
 const CHARGE_DURATION = 1500; // ms
 
 let abortController = null;
-let chargeFill = null;
 
-export function initChargeSystem(packElement, appElement, onChargeComplete) {
+export function initChargeSystem(packElement, appElement, chargeFill, onChargeComplete) {
   // Remove any previously attached global listeners so repeated calls don't stack.
   if (abortController) {
     abortController.abort();
@@ -11,18 +10,16 @@ export function initChargeSystem(packElement, appElement, onChargeComplete) {
   abortController = new AbortController();
   const { signal } = abortController;
 
-  // Create a single charge bar on first call.
-  if (!chargeFill) {
-    const chargeBar = document.createElement('div');
-    chargeBar.className = 'charge-bar';
-    chargeBar.innerHTML = '<div class="charge-fill"></div>';
-    appElement.appendChild(chargeBar);
-    chargeFill = chargeBar.querySelector('.charge-fill');
-  }
-
   let charging = false;
   let chargeStartTime = 0;
   let animationFrame = null;
+
+  function resetChargeBar() {
+    if (chargeFill) {
+      chargeFill.style.width = '0%';
+      chargeFill.style.background = '#fff';
+    }
+  }
 
   function updateCharge(timestamp) {
     if (!charging) return;
@@ -32,10 +29,11 @@ export function initChargeSystem(packElement, appElement, onChargeComplete) {
     chargeFill.style.background = getChargeColor(progress);
 
     if (progress >= 1) {
-      onChargeComplete();
       charging = false;
       packElement.classList.remove('pack-shake');
       appElement.classList.remove('screen-shake');
+      resetChargeBar();
+      onChargeComplete();
       return;
     }
 
@@ -57,7 +55,7 @@ export function initChargeSystem(packElement, appElement, onChargeComplete) {
     cancelAnimationFrame(animationFrame);
     packElement.classList.remove('pack-shake');
     appElement.classList.remove('screen-shake');
-    chargeFill.style.width = '0%';
+    resetChargeBar();
   }
 
   window.addEventListener('keydown', (e) => {
@@ -74,7 +72,7 @@ export function initChargeSystem(packElement, appElement, onChargeComplete) {
     }
   }, { signal });
 
-  return { startCharge, releaseCharge };
+  return { startCharge, releaseCharge, resetChargeBar };
 }
 
 function getChargeColor(progress) {
